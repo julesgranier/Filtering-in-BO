@@ -1,0 +1,5 @@
+{
+  "name": "Mate Curation Dashboard",
+  "description": "An ultra-simple back-office tool for the Mate community team to review, filter, and manage user registration requests with prioritized sorting and automated feedback systems.",
+  "requestFramePermissions": []
+}
